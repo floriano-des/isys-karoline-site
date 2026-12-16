@@ -48,6 +48,109 @@
   <script src="assets/vendor/gsap-3.15.0.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger-3.15.0.min.js" defer></script>
   <script src="motion.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "LocalBusiness",
+            "HealthAndBeautyBusiness"
+          ],
+          "@id": "https://isyskarolinepersonal.com.br/#atendimento",
+          "name": "Isys Karoline",
+          "description": "Personal Trainer e Pilates clássico exclusivamente para mulheres em Palmital/SP.",
+          "url": "https://isyskarolinepersonal.com.br/",
+          "image": "https://isyskarolinepersonal.com.br/assets/images/isys-social-v1.jpg",
+          "telephone": "+55 18 99717-5944",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Palmital",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Palmital"
+          },
+          "founder": {
+            "@id": "https://isyskarolinepersonal.com.br/#isys"
+          },
+          "sameAs": [
+            "https://www.instagram.com/isyskaroline/"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://isyskarolinepersonal.com.br/#isys",
+          "name": "Isys Karoline",
+          "jobTitle": "Personal Trainer e instrutora de Pilates clássico",
+          "url": "https://isyskarolinepersonal.com.br/",
+          "worksFor": {
+            "@id": "https://isyskarolinepersonal.com.br/#atendimento"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Unimar"
+          },
+          "knowsAbout": [
+            "Educação Física",
+            "Pilates clássico",
+            "Condicionamento físico"
+          ],
+          "sameAs": [
+            "https://www.instagram.com/isyskaroline/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://isyskarolinepersonal.com.br/#website",
+          "url": "https://isyskarolinepersonal.com.br/",
+          "name": "Isys Karoline",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://isyskarolinepersonal.com.br/#isys"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://isyskarolinepersonal.com.br/#personal-trainer",
+          "name": "Personal Trainer",
+          "serviceType": "Personal Trainer",
+          "description": "Fortalecimento e condicionamento com um treino pensado para os objetivos de cada aluna, com orientação próxima na execução dos exercícios.",
+          "provider": {
+            "@id": "https://isyskarolinepersonal.com.br/#atendimento"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Palmital"
+          },
+          "audience": {
+            "@type": "PeopleAudience",
+            "suggestedGender": "female"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://isyskarolinepersonal.com.br/#pilates-classico",
+          "name": "Pilates clássico",
+          "serviceType": "Pilates clássico",
+          "description": "Prática que conecta força, mobilidade e consciência corporal, em aulas com orientação individual.",
+          "provider": {
+            "@id": "https://isyskarolinepersonal.com.br/#atendimento"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Palmital"
+          },
+          "audience": {
+            "@type": "PeopleAudience",
+            "suggestedGender": "female"
+          }
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
